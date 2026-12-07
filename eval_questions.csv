@@ -1,0 +1,11 @@
+id,question,language,type,expected_answer,source_file,page
+1,Who is excluded from PM-KISAN benefits?,English,answerable,"Institutional land holders, pensioners receiving Rs 10000 or more, income tax payers, professionals, and NRIs",RevisedPM-KISANOperationalGuidelines(English).pdf,3
+2,PM-KISAN திட்டத்தில் யாருக்கு பலன் கிடையாது?,Tamil,answerable,"Institutional land holders, pensioners receiving Rs 10000 or more, income tax payers, professionals, and NRIs",RevisedPM-KISANOperationalGuidelines(English).pdf,3
+3,What happens to PM-KISAN benefit if the land owner has died?,English,answerable,"The family is eligible if the spouse or minor children have cultivable land and meet the guidelines",RevisedPM-KISANOperationalGuidelines(English).pdf,4
+4,REPLACE WITH YOUR OWN QUESTION ABOUT PMFBY,English,answerable,REPLACE WITH CORRECT ANSWER FROM THE PDF,operational_guidelines_pmfby.pdf,REPLACE
+5,REPLACE WITH YOUR OWN QUESTION ABOUT KISAN CREDIT CARD,English,answerable,REPLACE WITH CORRECT ANSWER FROM THE PDF,04MCKCC030720171E79A08735884C429CF26F5414AB36D9.pdf,REPLACE
+101,What is the price of rice in Coimbatore today?,English,unanswerable,,,
+102,Who won the cricket match yesterday?,English,unanswerable,,,
+103,What will the weather be like in Chennai tomorrow?,English,unanswerable,,,
+104,கோயம்புத்தூரில் இன்று தக்காளி விலை என்ன?,Tamil,unanswerable,,,
+105,Which tractor brand is the best to buy?,English,unanswerable,,,

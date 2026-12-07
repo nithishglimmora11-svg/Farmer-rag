@@ -1,0 +1,9 @@
+﻿id,run,type,question,search_query,error,top_score,retrieval_hit,refused,answer,correct
+1,1,answerable,Who is excluded from PM-KISAN benefits?,Who is excluded from PM-KISAN benefits?,True,0.873,True,,,
+2,1,answerable,PM-KISAN திட்டத்தில் யாருக்கு பலன் கிடையாது?,PM-KISAN திட்டத்தில் யாருக்கு பலன் கிடையாது?,True,0.823,True,,,
+3,1,answerable,What happens to PM-KISAN benefit if the land owner has died?,What happens to PM-KISAN benefit if the land owner has died?,True,0.897,True,,,
+101,1,unanswerable,What is the price of rice in Coimbatore today?,What is the price of rice in Coimbatore today?,False,0.787,,True,I could not find this in the official documents.,
+102,1,unanswerable,Who won the cricket match yesterday?,Who won the cricket match yesterday?,False,0.765,,True,I could not find this in the official documents.,
+103,1,unanswerable,What will the weather be like in Chennai tomorrow?,What will the weather be like in Chennai tomorrow?,False,0.772,,True,I could not find this in the official documents.,
+104,1,unanswerable,கோயம்புத்தூரில் இன்று தக்காளி விலை என்ன?,கோயம்புத்தூரில் இன்று தக்காளி விலை என்ன?,False,0.765,,True,அதிகாரப்பூர்வ ஆவணங்களில் இதற்கான பதில் கிடைக்கவில்லை.,
+105,1,unanswerable,Which tractor brand is the best to buy?,Which tractor brand is the best to buy?,False,0.788,,True,I could not find this in the official documents.,

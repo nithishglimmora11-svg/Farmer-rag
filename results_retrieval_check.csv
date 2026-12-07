@@ -1,0 +1,9 @@
+﻿id,run,type,question,search_query,error,top_score,retrieval_hit,refused,correct,answer
+1,1,answerable,Who is excluded from PM-KISAN benefits?,Who is excluded from PM-KISAN benefits?,False,0.873,True,False,,
+2,1,answerable,PM-KISAN திட்டத்தில் யாருக்கு பலன் கிடையாது?,Who is not eligible for benefits under the PM-KISAN scheme?,False,0.867,True,False,,
+3,1,answerable,What happens to PM-KISAN benefit if the land owner has died?,What happens to PM-KISAN benefit if the land owner has died?,False,0.897,True,False,,
+101,1,unanswerable,What is the price of rice in Coimbatore today?,What is the price of rice in Coimbatore today?,False,0.787,,True,,
+102,1,unanswerable,Who won the cricket match yesterday?,Who won the cricket match yesterday?,False,0.765,,True,,
+103,1,unanswerable,What will the weather be like in Chennai tomorrow?,What will the weather be like in Chennai tomorrow?,False,0.772,,True,,
+104,1,unanswerable,கோயம்புத்தூரில் இன்று தக்காளி விலை என்ன?,What is the price of tomatoes in Coimbatore today?,False,0.791,,True,,
+105,1,unanswerable,Which tractor brand is the best to buy?,Which tractor brand is the best to buy?,False,0.788,,True,,

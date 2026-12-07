@@ -1,0 +1,10 @@
+# Secrets - never commit or share
+.env
+
+# Environment and generated files
+venv/
+__pycache__/
+chroma_db/
+
+# Source PDFs (large; download them from the official sites, see README)
+data/pdfs/*.pdf
